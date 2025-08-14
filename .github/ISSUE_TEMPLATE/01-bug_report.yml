@@ -1,0 +1,56 @@
+name: 🐞 Bug/Fehler
+description: Einen Fehler melden
+title: "[BUG] <title>"
+labels: ["Bug", "Needs Triage"]
+body:
+  - type: textarea
+    attributes:
+      label: Aktuelles Verhalten
+      description: Eine kurze Beschreibung des Fehlers, der aufgetreten ist.
+    validations:
+      required: false
+  - type: textarea
+    attributes:
+      label: Erwartetes Verhalten
+      description: Eine kurze Beschreibung dessen, was passieren sollte.
+    validations:
+      required: false
+  - type: textarea
+    attributes:
+      label: Schritte zum Reproduzieren
+      description: Steps to reproduce the behavior.
+      placeholder: |
+        1. In this environment...
+        1. With this config...
+        1. Run '...'
+        1. See error...
+    validations:
+      required: false
+  - type: dropdown
+    id: browsers
+    attributes:
+      label: Welcher Browser wurde verwendet?
+      multiple: true
+      options:
+        - Firefox
+        - Chrome
+        - Microsoft Edge
+        - Safari
+        - Safari iOS
+        - Google Chrome iOS
+  - type: input
+    attributes:
+      label: Browser-Version
+      description: |
+        Bitte geben Sie die Version des Browsers an, in dem der Fehler aufgetreten ist.
+        Sie können die Version in den Einstellungen des Browsers finden.
+    validations:
+      required: false
+  - type: textarea
+    attributes:
+      label: Zusätzliche Informationen
+      description: |
+        Links zu relevanten Issues, Screenshots, Log-Dateien oder andere Informationen, die bei der Diagnose des Fehlers helfen könnten.
+        Tip: Sie können auch Dateien anhängen, indem Sie sie in dieses Feld ziehen.
+    validations:
+      required: false
