@@ -1,6 +1,6 @@
 name: 🐞 Bug/Fehler
 description: Einen Fehler melden
-title: "[BUG] <title>"
+title: ""
 labels: ["Bug", "Needs Triage"]
 body:
   - type: textarea
